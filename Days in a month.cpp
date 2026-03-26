@@ -6,7 +6,7 @@
 int main()
 {
     float weight, money;
-    int distance
+    int distance;
     int answer = 0;
     while (answer == 0) {
 
