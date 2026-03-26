@@ -5,85 +5,51 @@
 
 int main()
 {
-    int Month;
+    int math;
+    int base, height, radius;
+    float calc;
     int answer = 0;
     while (answer == 0) {
 
 
-        std::cout << "What is the number of days the month?\n";
-        std::cin >> Month;
-            if (Month == 3)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
+        std::cout << "1. Calculate the Area of a Circle\n";
+        std::cout << "2. Calculate the Area of a Rectangle\n";
+        std::cout << "3. Calculate the Area of a Triangle\n";
+        std::cout << "4. Quit\n";
+        std::cout << "Enter your choice (1–4):\n";
+        std::cin >> math;
+        if (math == 4) {
+            std::cout << "Bye\n";
+            answer++;
             }
-            else if (Month == 7)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 10)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 12)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 6)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 11)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 1)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 5)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 8)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 4)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 9)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 2)
-            {
-                int year;
-                std::cout << "What year is it?";
-                std::cin >> year;
-                if (year % 4 == 0)
-                {
-                    std::cout << "This month has 29 days";
-                }
-                else {
-                    std::cout << "This month has 28 days";
-                }
-                answer++;
-            }
-            else {
-                std::cout << "That's not a month, try again\n";
-            }
+        else if (math == 3) {
+            std::cout << "What is the base?\n";
+            std::cin >> base;
+            std::cout << "What is the height?\n";
+            std::cin >> height;
+            calc = base * height * 0.5;
+            std::cout << "The area is " << calc;
+            answer++;
+        }
+        else if (math == 2) {
+            std::cout << "What is the base?\n";
+            std::cin >> base;
+            std::cout << "What is the height?\n";
+            std::cin >> height;
+            calc = base * height;
+            std::cout << "The area is " << calc;
+            answer++;
+        }
+        else if (math == 1) {
+            std::cout << "What is the radius?\n";
+            std::cin >> radius;
+            calc = radius * radius * 3.14;
+            std::cout << "The area is " << calc;
+            answer++;
+        }
+        else {
+            std::cout << "Not a valid input, try again\n";
+        }
     }
 }
 
