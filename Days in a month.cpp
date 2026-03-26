@@ -5,85 +5,79 @@
 
 int main()
 {
-    int Month;
+    float weight, money;
+    int distance
     int answer = 0;
     while (answer == 0) {
 
-
-        std::cout << "What is the number of days the month?\n";
-        std::cin >> Month;
-            if (Month == 3)
-            {
-                std::cout << "This month has 31 days";
+        std::cout << "How many kilograms is it?\n";
+        std::cin >> weight;
+        if (weight < 0) {
+            std::cout << "Too light, try again\n";
+        }else if (weight > 0 && weight <= 2) {
+            std::cout << "How far do you want to send it?\n";
+            std::cin >> distance;
+            if (distance < 10) {
+                std::cout << "not worth shipping, try again\n";
+            }else if (distance > 10 && distance < 3000) {
+                distance = (distance / 500) + 1;
+                money = distance * 1.10;
+                std::cout << "That will cost $" << money;
                 answer++;
             }
-            else if (Month == 7)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
+            else{
+                std::cout << "too far to ship, try again\n";
             }
-            else if (Month == 10)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
+        } else if (weight > 2 && weight <= 6) {
+            std::cout << "How far do you want to send it?\n";
+            std::cin >> distance;
+            if (distance < 10) {
+                std::cout << "not worth shipping, try again\n";
             }
-            else if (Month == 12)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 6)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 11)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 1)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 5)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 8)
-            {
-                std::cout << "This month has 31 days";
-                answer++;
-            }
-            else if (Month == 4)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 9)
-            {
-                std::cout << "This month has 30 days";
-                answer++;
-            }
-            else if (Month == 2)
-            {
-                int year;
-                std::cout << "What year is it?";
-                std::cin >> year;
-                if (year % 4 == 0)
-                {
-                    std::cout << "This month has 29 days";
-                }
-                else {
-                    std::cout << "This month has 28 days";
-                }
+            else if (distance > 10 && distance < 3000) {
+                distance = (distance / 500) + 1;
+                money = distance * 2.20;
+                std::cout << "That will cost $" << money;
                 answer++;
             }
             else {
-                std::cout << "That's not a month, try again\n";
+                std::cout << "too far to ship, try again\n";
             }
+        } else if (weight > 6 && weight <= 10) {
+            std::cout << "How far do you want to send it?\n";
+            std::cin >> distance;
+            if (distance < 10) {
+                std::cout << "not worth shipping, try again\n";
+            }
+            else if (distance > 10 && distance < 3000) {
+                distance = (distance / 500) + 1;
+                money = distance * 3.70;
+                std::cout << "That will cost $" << money;
+                answer++;
+            }
+            else {
+                std::cout << "too far to ship, try again\n";
+            }
+        } else if (weight > 10 && weight <= 20) {
+            std::cout << "How far do you want to send it?\n";
+            std::cin >> distance;
+            if (distance < 10) {
+                std::cout << "not worth shipping, try again\n";
+            }
+            else if (distance > 10 && distance < 3000) {
+                distance = (distance / 500) + 1;
+                money = distance * 4.80;
+                std::cout << "That will cost $" << money;
+                answer++;
+            }
+            else {
+                std::cout << "too far to ship, try again\n";
+            }
+        }
+        else {
+            std::cout << "Too heavy, try again\n";
+        }
+       
     }
 }
 
